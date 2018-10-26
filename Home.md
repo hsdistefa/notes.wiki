@@ -21,3 +21,10 @@
 ## Website
 - Domain name
 
+## Pageranking
+- Submit the site to business directories
+- Submit site to Google Local / Places
+- Open social media accounts on Facebook, Twitter, Google Plus, Twitter, etc.
+- Forum/blog posting related to niche, sig w/ link to website
+
+
