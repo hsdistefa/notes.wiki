@@ -27,4 +27,15 @@
 - Open social media accounts on Facebook, Twitter, Google Plus, Twitter, etc.
 - Forum/blog posting related to niche, sig w/ link to website
 
+#### Blackhat
+- Buy expired high-authority domains (expireddomains.net, moonsy.com)
+- Make sure that it has good domain authority (30+), good citation flow and trust flow (10-15+)
+  - Find this out at majesticseo.com
+- Set them up so that they look like legit sites with your site backlinked
+- Unethical
+
+#### Whitehat
+- Find high authority websites willing to make permalinks to your site from theirs
+  - Ask them to do a product review, or do a product giveaway
+
 
